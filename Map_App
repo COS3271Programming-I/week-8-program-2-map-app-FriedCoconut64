@@ -1,0 +1,42 @@
+package myMain;
+import java.util.Scanner;
+import java.util.Arrays;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Map;
+import java.util.HashMap;
+	public class MainClass {
+		static Scanner userinput = new Scanner(System.in);
+		public static void main(String[] args){
+			Map<String,String> login = new HashMap<>();
+			Map<String,String> phrases = new HashMap<>();
+			login.put("nert4!", "tji82e#");
+			login.put("y3cb9q", "tji82e#");
+			login.put("cbi8%67!", "iiclaso");
+			login.put("p[*7d", "qwe3@");
+			login.put("n12v0", "mc3@");
+			phrases.put("nert4!", "Hello there Stephanie, How is your day?");
+			phrases.put("y3cb9q", "Self destruct in 3 days");
+			phrases.put("cbi8%67!", "Feeling like tacos tonight?");
+			phrases.put("p[*7d", "Hey Steve, want to come over for the game tonight?");
+			phrases.put("n12v0", "*beep* *beep*");
+			
+			System.out.println("Please enter your username");
+			String t = userinput.nextLine();
+			
+			if (login.containsKey(t)) {
+				System.out.println("Please enter your password:");
+				String i = userinput.nextLine();
+				if (i.equals(login.get(t))){
+					System.out.println(phrases.get(t)); 
+				}else {
+					System.out.println("Incorrect username or password, program ending");
+				}
+			}else {
+				System.out.println("Incorrect username or password, program ending");
+				}
+			} 
+				
+		 }
+
+				
